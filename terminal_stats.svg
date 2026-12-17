@@ -24,16 +24,16 @@
 <text x="20" y="268" fill="#3FB950" font-size="14" font-family="DejaVu Sans Mono, monospace">$ languages</text>
 <text x="20" y="290" fill="#8B949E" font-size="13" font-family="DejaVu Sans Mono, monospace">  Python    </text>
 <rect x="150" y="277" width="370" height="11" rx="3" fill="#161B22"/>
-<rect x="150" y="277" width="155" height="11" rx="3" fill="#3FB950"/>
-<text x="530" y="290" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">42.1%</text>
+<rect x="150" y="277" width="154" height="11" rx="3" fill="#3FB950"/>
+<text x="530" y="290" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">41.8%</text>
 <text x="20" y="312" fill="#8B949E" font-size="13" font-family="DejaVu Sans Mono, monospace">  Kotlin    </text>
 <rect x="150" y="299" width="370" height="11" rx="3" fill="#161B22"/>
-<rect x="150" y="299" width="118" height="11" rx="3" fill="#3FB950"/>
-<text x="530" y="312" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">32.1%</text>
+<rect x="150" y="299" width="119" height="11" rx="3" fill="#3FB950"/>
+<text x="530" y="312" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">32.2%</text>
 <text x="20" y="334" fill="#8B949E" font-size="13" font-family="DejaVu Sans Mono, monospace">  Java      </text>
 <rect x="150" y="321" width="370" height="11" rx="3" fill="#161B22"/>
 <rect x="150" y="321" width="44" height="11" rx="3" fill="#3FB950"/>
-<text x="530" y="334" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">12.0%</text>
+<text x="530" y="334" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">12.1%</text>
 <text x="20" y="356" fill="#8B949E" font-size="13" font-family="DejaVu Sans Mono, monospace">  JavaScript</text>
 <rect x="150" y="343" width="370" height="11" rx="3" fill="#161B22"/>
 <rect x="150" y="343" width="20" height="11" rx="3" fill="#3FB950"/>
@@ -41,14 +41,14 @@
 <text x="20" y="378" fill="#8B949E" font-size="13" font-family="DejaVu Sans Mono, monospace">  CSS       </text>
 <rect x="150" y="365" width="370" height="11" rx="3" fill="#161B22"/>
 <rect x="150" y="365" width="16" height="11" rx="3" fill="#3FB950"/>
-<text x="530" y="378" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">4.4%</text>
+<text x="530" y="378" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">4.5%</text>
 <text x="20" y="404" fill="#3FB950" font-size="14" font-family="DejaVu Sans Mono, monospace">$ status</text>
 <text x="20" y="426" fill="#8B949E" font-size="14" font-family="DejaVu Sans Mono, monospace">  state     </text>
 <text x="116.0" y="426" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">coding</text>
 <text x="20" y="448" fill="#8B949E" font-size="14" font-family="DejaVu Sans Mono, monospace">  since     </text>
-<text x="116.0" y="448" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">4h 58m</text>
+<text x="116.0" y="448" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">2h 38m</text>
 <text x="20" y="470" fill="#8B949E" font-size="14" font-family="DejaVu Sans Mono, monospace">  next      </text>
-<text x="116.0" y="470" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">eating @ 18:00 WIB</text>
+<text x="116.0" y="470" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">eating @ 12:00 WIB</text>
 <text x="20" y="496" fill="#3FB950" font-size="14" font-family="DejaVu Sans Mono, monospace">$ exit</text>
 <text x="20" y="518" fill="#8B949E" font-size="14" font-family="DejaVu Sans Mono, monospace">            </text>
 <text x="116.0" y="518" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">bye.</text>

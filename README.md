@@ -36,11 +36,11 @@ Personal projects, practical tools, and things I wanted to exist.
 
 | Project | Description |
 | :--- | :--- |
+| [**CasperVerse**](https://github.com/GenzPx/CasperVerse) | offline ai system |
 | [**chessportable**](https://github.com/GenzPx/chessportable) | pure-python cli chess |
 | [**STANG**](https://github.com/GenzPx/STANG) | stang — python |
 | [**MonitoredCheck**](https://github.com/GenzPx/MonitoredCheck) | system monitor app |
 | [**EduKids**](https://github.com/GenzPx/EduKids) | kids learning app |
-| [**CasperVerse**](https://github.com/GenzPx/CasperVerse) | offline ai system |
 | [**music**](https://github.com/GenzPx/music) | offline music player |
 
 <!-- PROJECTS:END -->

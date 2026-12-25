@@ -25,7 +25,7 @@
 <text x="20" y="290" fill="#8B949E" font-size="13" font-family="DejaVu Sans Mono, monospace">  Python    </text>
 <rect x="150" y="277" width="370" height="11" rx="3" fill="#161B22"/>
 <rect x="150" y="277" width="142" height="11" rx="3" fill="#3FB950"/>
-<text x="530" y="290" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">38.5%</text>
+<text x="530" y="290" fill="#E6EDF3" font-size="13" font-family="DejaVu Sans Mono, monospace">38.6%</text>
 <text x="20" y="312" fill="#8B949E" font-size="13" font-family="DejaVu Sans Mono, monospace">  Kotlin    </text>
 <rect x="150" y="299" width="370" height="11" rx="3" fill="#161B22"/>
 <rect x="150" y="299" width="125" height="11" rx="3" fill="#3FB950"/>
@@ -46,7 +46,7 @@
 <text x="20" y="426" fill="#8B949E" font-size="14" font-family="DejaVu Sans Mono, monospace">  state     </text>
 <text x="116.0" y="426" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">coding</text>
 <text x="20" y="448" fill="#8B949E" font-size="14" font-family="DejaVu Sans Mono, monospace">  since     </text>
-<text x="116.0" y="448" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">2h 51m</text>
+<text x="116.0" y="448" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">2h 37m</text>
 <text x="20" y="470" fill="#8B949E" font-size="14" font-family="DejaVu Sans Mono, monospace">  next      </text>
 <text x="116.0" y="470" fill="#E6EDF3" font-size="14" font-family="DejaVu Sans Mono, monospace">eating @ 12:00 WIB</text>
 <text x="20" y="496" fill="#3FB950" font-size="14" font-family="DejaVu Sans Mono, monospace">$ exit</text>
